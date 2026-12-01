@@ -1,10 +1,10 @@
 ---
 title: "Brock Purdy Stat Tracker"
-updated: "2026-11-24"
+updated: "2026-11-30"
 season: 2026
 throughGame:
-  gameId: "2026_11_MIN_SF"
-  gameWeek: "2026-week-11"
+  gameId: "2026_12_SEA_SF"
+  gameWeek: "2026-week-12"
 seasons:
   - season: 2022
     games: 20
@@ -23,9 +23,9 @@ seasons:
     played: 11
     dnp: 8
   - season: 2026
-    games: 10
+    games: 11
     played: 10
-    dnp: 0
+    dnp: 1
 gameLog:
   - gameId: "2026_01_SF_LA"
     gameWeek: "2026-week-01"
@@ -127,6 +127,16 @@ gameLog:
       sf: 35
       opponent: 10
     played: true
+  - gameId: "2026_12_SEA_SF"
+    gameWeek: "2026-week-12"
+    week: 12
+    gameType: "REG"
+    opponent: "SEA"
+    venue: "home"
+    result:
+      sf: 20
+      opponent: 17
+    played: false
 stats:
   - player: "Brock Purdy"
     team: "SF"
