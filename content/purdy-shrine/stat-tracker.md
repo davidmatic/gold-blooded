@@ -1,10 +1,10 @@
 ---
 title: "Brock Purdy Stat Tracker"
-updated: "2026-11-30"
+updated: "2026-12-07"
 season: 2026
 throughGame:
-  gameId: "2026_12_SEA_SF"
-  gameWeek: "2026-week-12"
+  gameId: "2026_13_SF_NYG"
+  gameWeek: "2026-week-13"
 seasons:
   - season: 2022
     games: 20
@@ -23,8 +23,8 @@ seasons:
     played: 11
     dnp: 8
   - season: 2026
-    games: 11
-    played: 10
+    games: 12
+    played: 11
     dnp: 1
 gameLog:
   - gameId: "2026_01_SF_LA"
@@ -137,6 +137,16 @@ gameLog:
       sf: 20
       opponent: 17
     played: false
+  - gameId: "2026_13_SF_NYG"
+    gameWeek: "2026-week-13"
+    week: 13
+    gameType: "REG"
+    opponent: "NYG"
+    venue: "away"
+    result:
+      sf: 33
+      opponent: 23
+    played: true
 stats:
   - player: "Brock Purdy"
     team: "SF"
@@ -432,7 +442,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 206
+    value: 231
     label: "Cmp"
   - player: "Brock Purdy"
     team: "SF"
@@ -440,7 +450,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 290
+    value: 324
     label: "Att"
   - player: "Brock Purdy"
     team: "SF"
@@ -448,7 +458,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 71
+    value: 71.3
     label: "Cmp%"
   - player: "Brock Purdy"
     team: "SF"
@@ -456,7 +466,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 2624
+    value: 2932
     label: "Yds"
   - player: "Brock Purdy"
     team: "SF"
@@ -472,7 +482,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 23
+    value: 27
     label: "TD"
   - player: "Brock Purdy"
     team: "SF"
@@ -488,7 +498,7 @@ stats:
     scope:
       type: "season"
       season: 2026
-    value: 222
+    value: 232
     label: "Rush Yds"
   - player: "Brock Purdy"
     team: "SF"
@@ -505,7 +515,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 1265
+    value: 1290
     label: "Cmp"
   - player: "Brock Purdy"
     team: "SF"
@@ -514,7 +524,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 1872
+    value: 1906
     label: "Att"
   - player: "Brock Purdy"
     team: "SF"
@@ -523,7 +533,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 67.6
+    value: 67.7
     label: "Cmp%"
   - player: "Brock Purdy"
     team: "SF"
@@ -532,7 +542,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 16054
+    value: 16362
     label: "Yds"
   - player: "Brock Purdy"
     team: "SF"
@@ -550,7 +560,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 115
+    value: 119
     label: "TD"
   - player: "Brock Purdy"
     team: "SF"
@@ -568,7 +578,7 @@ stats:
       type: "seasons"
       from: 2022
       to: 2026
-    value: 1008
+    value: 1018
     label: "Rush Yds"
   - player: "Brock Purdy"
     team: "SF"
@@ -1137,6 +1147,62 @@ stats:
     scope:
       type: "game"
       gameId: "2026_11_MIN_SF"
+    value: 0
+    label: "Rush TD"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "completions"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 25
+    label: "Cmp"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "attempts"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 34
+    label: "Att"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "passing_yards"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 308
+    label: "Yds"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "passing_tds"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 4
+    label: "TD"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "passing_interceptions"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 0
+    label: "INT"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "rushing_yards"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
+    value: 10
+    label: "Rush Yds"
+  - player: "Brock Purdy"
+    team: "SF"
+    stat: "rushing_tds"
+    scope:
+      type: "game"
+      gameId: "2026_13_SF_NYG"
     value: 0
     label: "Rush TD"
 ---
